@@ -1,0 +1,30 @@
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Pytest/temp
+.pytest_cache/
+pytest-cache-files-*/
+*.tmp
+
+# Virtual environments
+.venv/
+venv/
+backend/.venv/
+
+# Local dependency bundles
+backend/vendor_lib/
+
+# Environment files
+.env
+.env.*
+
+# Logs and local runtime files
+*.log
+*.pid
+http-server.err.log
+.localhost-bg.pids.json
+
+# Local data artifacts
+var/uploads/
+var/tmp/
